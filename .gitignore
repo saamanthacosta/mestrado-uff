@@ -1,5 +1,11 @@
 mestrado-uff/
 
+.opencode/
+.github/
+.cline/
+.gemini/
+.vscode/
+
 .obsidian/cache
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
