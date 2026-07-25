@@ -1,0 +1,9 @@
+mestrado-uff/
+
+.obsidian/cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+.DS_Store
+__pycache__/
+*.pyc
