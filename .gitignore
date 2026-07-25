@@ -1,9 +1,12 @@
 mestrado-uff/
 
 .opencode/
+.agents/
 .github/
 .cline/
+.clinerules/
 .gemini/
+.opencode/
 .vscode/
 
 .obsidian/cache
